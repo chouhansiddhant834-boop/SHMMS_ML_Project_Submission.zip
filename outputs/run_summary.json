@@ -1,0 +1,33 @@
+{
+  "initial_rows":18040,
+  "dedup_rows":18000,
+  "duplicates_removed":40,
+  "train_rows_raw":13500,
+  "train_rows_balanced":17249,
+  "test_rows":4500,
+  "base_noshow_rate":0.2483,
+  "feature_cols":[
+    "department",
+    "lead_time_days",
+    "sms_reminder",
+    "prior_noshows",
+    "age_bracket",
+    "chronic_care_flag",
+    "insurance_type",
+    "day_of_week",
+    "same_day_booking",
+    "long_lead_unreminded",
+    "repeat_noshow_risk",
+    "weekend_adjacent"
+  ],
+  "best_noshow_model":"Logistic Regression",
+  "best_accuracy":0.8149,
+  "best_precision":0.6322,
+  "best_recall":0.6079,
+  "best_f1":0.6198,
+  "best_roc_auc":0.833,
+  "forecast_mae_beds":4.11,
+  "forecast_mape_pct":1.39,
+  "peak_forecast_beds":306.2,
+  "surge_alert_days":6
+}
